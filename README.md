@@ -1,11 +1,11 @@
-# 🏛️ GovForge
+# 🏛️ Causalex
 A modular, source-available simulation engine for sovereign policy orchestration, using structural causal graphs (DAGs) to model systemic economic trade-offs.
 
 ### Government Policy Simulation Framework
 
-GovForge is a data-private, modular, source-available simulation engine designed for states, central planners, and public policy institutions. Utilizing Judea Pearl's structural causal frameworks and Directed Acyclic Graphs (DAGs), it allows sovereign entities to simulate the systemic trade-offs of major economic interventions—such as Universal Basic Income (UBI) rollouts, automation taxation, and wealth fund sterilization—without compromising national data security.
+Causalex is a data-private, modular, source-available simulation engine designed for states, central planners, and public policy institutions. Utilizing Judea Pearl's structural causal frameworks and Directed Acyclic Graphs (DAGs), it allows sovereign entities to simulate the systemic trade-offs of major economic interventions—such as Universal Basic Income (UBI) rollouts, automation taxation, and wealth fund sterilization—without compromising national data security.
 
-Unlike traditional black-box machine learning models or rigid econometric frameworks, GovForge contains **NO pre-trained weights, NO built-in data, and NO statistical assumptions about your economy.** It is a pure, object-oriented execution sandbox: you bring your own local data, snap together your specific sector plugins, and evaluate policy levers transparently.
+Unlike traditional black-box machine learning models or rigid econometric frameworks, Causalex contains **NO pre-trained weights, NO built-in data, and NO statistical assumptions about your economy.** It is a pure, object-oriented execution sandbox: you bring your own local data, snap together your specific sector plugins, and evaluate policy levers transparently.
 
 ---
 
@@ -14,7 +14,7 @@ Unlike traditional black-box machine learning models or rigid econometric framew
 
 - **Zero-Data Architecture:** The core repository is an empty mathematical shell. It provides the graph execution environment, time-lagged loop handling, and validation metrics, leaving the statistical estimation entirely to local teams.
 
-- **Radical Transparency:** Every causal link is an explicit, readable line of code. Policy decisions can be fully audited down to the exact mathematical equation governing a specific node, eliminating the liability of algorithmic bias.
+- **Radical Transparency:** Every causal link is an explicit, readable line of code. Policy decisions can be fully audited down to the exact mathematical equation erning a specific node, eliminating the liability of algorithmic bias.
 
 - **The Freedom Parameter:** The framework does not attempt to centrally plan prices or manage individual business operations. It focuses on isolating target nodes (e.g., poverty headcounts and baseline purchasing power) while letting intermediate market dynamics flow naturally.
 
@@ -24,12 +24,12 @@ Unlike traditional black-box machine learning models or rigid econometric framew
 
 ### 🔌 Plug-and-Play Architecture
 
-GovForge is built around independent modules.
+Causalex is built around independent modules.
 
 Add, remove, or replace sectors, policies, economic mechanisms, and evaluation metrics without modifying the core engine.
 
 ```python
-from govforge import Simulation
+from causalex import Simulation
 
 sim = Simulation()
 
@@ -85,7 +85,7 @@ Organizations can develop their own internal libraries of reusable policy module
 
 Every relationship, equation, and assumption remains visible and auditable.
 
-GovForge does not hide decision logic behind black-box models.
+Causalex does not hide decision logic behind black-box models.
 
 Users can inspect:
 
@@ -102,7 +102,7 @@ This makes peer review, auditing, and regulatory oversight significantly easier.
 
 ### 🔒 Data Sovereignty
 
-GovForge ships with:
+Causalex ships with:
 
 * No built-in datasets
 * No telemetry
@@ -118,7 +118,7 @@ Deploy locally, on-premises, or within air-gapped environments.
 
 ## 🏗️ Architecture
 
-GovForge models systems as interconnected graphs of policy-relevant entities.
+Causalex models systems as interconnected graphs of policy-relevant entities.
 
 ```text
 [ Policy Levers ]
@@ -154,7 +154,7 @@ Regional Productivity
 Economic Growth
 ```
 
-Users define the relationships; GovForge manages execution.
+Users define the relationships; Causalex manages execution.
 
 ---
 
@@ -162,7 +162,7 @@ Users define the relationships; GovForge manages execution.
 
 Real-world systems evolve over time.
 
-GovForge supports discrete simulation horizons, allowing users to model:
+Causalex supports discrete simulation horizons, allowing users to model:
 
 * Monthly dynamics
 * Quarterly dynamics
@@ -214,7 +214,7 @@ Ask questions such as:
 * What if a subsidy program was removed?
 * What if automation accelerated faster than expected?
 
-GovForge makes it possible to evaluate alternative policy trajectories in a controlled simulation environment.
+Causalex makes it possible to evaluate alternative policy trajectories in a controlled simulation environment.
 
 ---
 
@@ -223,13 +223,13 @@ GovForge makes it possible to evaluate alternative policy trajectories in a cont
 Install:
 
 ```bash
-pip install govforge
+pip install causalex
 ```
 
 Create a simulation:
 
 ```python
-from govforge import Simulation
+from causalex import Simulation
 
 sim = Simulation()
 
@@ -277,7 +277,7 @@ print(results)
 Create your own module:
 
 ```python
-from govforge import Module
+from causalex import Module
 
 class CarbonTax(Module):
 
@@ -302,14 +302,14 @@ No core modifications required.
 
 ## 📜 Licensing & Legal Status
 
-GovForge is published under a **Dual-License Framework** to balance community transparency with sovereign data privacy, while keeping the core engine completely free of financial cost.
+Causalex is published under a **Dual-License Framework** to balance community transparency with sovereign data privacy, while keeping the core engine completely free of financial cost.
 
 ### 1. The Community Tier (GNU AGPL v3)
-For researchers, universities, non-commercial projects, and public experimentation, GovForge is completely open-source under the **GNU Affero General Public License v3 (AGPL-3.0)**. 
+For researchers, universities, non-commercial projects, and public experimentation, Causalex is completely open-source under the **GNU Affero General Public License v3 (AGPL-3.0)**. 
 * *The Copyleft Constraint:* Any derivative work, plugin library, or internal system built using this core engine that is executed over a network must have its full source code made publicly available under the same AGPL license.
 
 ### 2. The Sovereign Government Tier (Zero-Cost Private License)
-Because sovereign states and public ministries cannot legally or securely publish their internal infrastructure pipelines to the public internet, GovForge provides an alternative **Private Institutional License**.
+Because sovereign states and public ministries cannot legally or securely publish their internal infrastructure pipelines to the public internet, Causalex provides an alternative **Private Institutional License**.
 * **Zero Financial Cost:** This license is entirely free. There are no tier structures, no enterprise paywalls, and no contract renewals. Internal state data teams can clone and deploy the engine privately on air-gapped networks without procurement friction.
 * **The Condition:** While it costs zero financial capital, this private license is completely conditional and non-transferable. 
 
@@ -324,7 +324,7 @@ For the exact legal terms governing reproduction, modification, and execution, s
 
 ## 🎯 Project Goals
 
-GovForge aims to provide a transparent and extensible foundation for policy simulation that is:
+Causalex aims to provide a transparent and extensible foundation for policy simulation that is:
 
 * Easy to understand
 * Easy to modify
@@ -332,13 +332,13 @@ GovForge aims to provide a transparent and extensible foundation for policy simu
 * Easy to audit
 * Difficult to lock into
 
-By keeping the core framework lightweight, modular, and Python-native, GovForge enables institutions to focus on policy design rather than software complexity.
+By keeping the core framework lightweight, modular, and Python-native, Causalex enables institutions to focus on policy design rather than software complexity.
 
 ---
 
 ## ⚠️ Disclaimer
 
-GovForge is a simulation framework, not an oracle.
+Causalex is a simulation framework, not an oracle.
 
 Simulation outputs depend entirely on:
 
